@@ -36,7 +36,7 @@ class Commit:
         self.branch = branch
         self.objects_dir=obj
 
-    def create_commit(self, tree_hash, message, author="author"):
+    def create_commit(self, tree_hash, message, author="Pragna"):
         import time
         import hashlib
         from pathlib import Path
