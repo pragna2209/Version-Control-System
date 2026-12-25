@@ -36,7 +36,7 @@ class Commit:
         self.branch = branch
         self.objects_dir=obj
 
-    def create_commit(self, tree_hash, message, author="raghavraghav"):
+    def create_commit(self, tree_hash, message, author="author"):
         import time
         import hashlib
         from pathlib import Path
@@ -64,7 +64,7 @@ class Commit:
 
         tree=Tree('obj') 
         current = Path.cwd() 
-        pat = Path(current)/Path('folder1')
+        pat = Path(current)
         tree_hash=tree.read_path(pat) 
         print(tree_hash)
         treeHash_path = current / "obj" /tree_hash
