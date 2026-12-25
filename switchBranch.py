@@ -23,7 +23,7 @@ if not branch_path.exists() or not branch_path.is_dir():
     sys.exit(1)
 
 
-current_branch_file = current / "crntbranch"
+current_branch_file = current / "crntBranch"
 current_branch_file.write_text(branch_name, encoding="utf-8")
 
 print(f"Switched to branch '{branch_name}'") 
