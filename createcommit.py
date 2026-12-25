@@ -64,7 +64,7 @@ class Commit:
 
         tree=Tree('obj') 
         current = Path.cwd() 
-        pat = Path(current)
+        pat = Path(current)/Path('folder1')
         tree_hash=tree.read_path(pat) 
         print(tree_hash)
         treeHash_path = current / "obj" /tree_hash
