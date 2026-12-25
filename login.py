@@ -38,7 +38,6 @@ def cli_login():
     username = input("Username: ").strip()
     email = input("Email: ").strip()
     password = getpass.getpass("Password: ")
-    print(password)
     if not username or not email or not password:
         print("All fields required")
         return
